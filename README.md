@@ -1,37 +1,52 @@
+<div align="center">
+
 # David George Constantin
 
-**Data Analyst | Python Developer | Automation & Business Intelligence**
+**Data Analyst · Python Developer · Automation Engineer**
 
-I build practical, end-to-end data projects that answer real business questions. Open to junior roles in Data Analysis, Business Intelligence, Automation, and IT Support.
+I turn raw data into clear business decisions through end-to-end analysis, automated pipelines, and interactive applications.
 
-### Featured Portfolio Projects
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?logo=github)](https://github.com/davidgeorgeconstantin-spec)
+[![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)](https://python.org)
+[![SQL](https://img.shields.io/badge/SQL-Proficient-orange)]()
 
-| Project | Type | Skills | Link |
-|---------|------|--------|------|
-| E-Commerce Sales Analysis | End-to-end analysis | pandas, visualization, KPIs, insights | [View](https://github.com/davidgeorgeconstantin-spec/ecommerce-sales-analysis) |
-| Customer Churn Analysis | Risk & retention | EDA, segmentation, recommendations | [View](https://github.com/davidgeorgeconstantin-spec/customer-churn-analysis) |
-| SQL Business Analytics | SQL reporting | Joins, aggregations, window functions | [View](https://github.com/davidgeorgeconstantin-spec/sql-business-analytics) |
-| Gold Trading Dashboard | Financial analysis | yfinance, technical indicators, Plotly | [View](https://github.com/davidgeorgeconstantin-spec/gold-trading-dashboard) |
-| Trading Analysis App | Interactive web app | Streamlit, dashboards, metrics | [View](https://github.com/davidgeorgeconstantin-spec/trading-analysis-app) |
-| Data Automation Suite | Process automation | Reporting, alerts, scripting | [View](https://github.com/davidgeorgeconstantin-spec/data-automation-suite) |
+</div>
 
-### What employers see in this portfolio
-- Clear business questions and actionable findings (not just code)
-- Data cleaning, analysis, visualization and reporting
-- SQL + Python combination
-- Professional documentation and structure
-- Both analytical and automation/web components
+---
 
-### Tech Stack
-**Python** (pandas, numpy, matplotlib, plotly, Streamlit) · **SQL** · **Git** · Data visualization · Automation
+### About
 
-### Education & Background
-Studying Ingineria Sistemelor Multimedia · Practical focus on data projects and trading systems
+Currently studying Ingineria Sistemelor Multimedia while building practical data and automation projects.  
+Focused on roles that combine analytical thinking with technical implementation (Data Analyst, BI, Automation, Junior Data Engineer).
+
+### Featured Projects
+
+| Project | Description | Stack | Link |
+|---------|-------------|-------|------|
+| E-Commerce Sales Analysis | Full revenue, AOV and segment analysis with insights | pandas, Plotly | [Repo](https://github.com/davidgeorgeconstantin-spec/ecommerce-sales-analysis) |
+| Customer Churn Analysis | Risk segmentation and retention recommendations | pandas, seaborn | [Repo](https://github.com/davidgeorgeconstantin-spec/customer-churn-analysis) |
+| SQL Business Analytics | Production-style queries for commercial questions | SQL | [Repo](https://github.com/davidgeorgeconstantin-spec/sql-business-analytics) |
+| Gold Trading Dashboard | Technical indicators and interactive financial charts | yfinance, Plotly | [Repo](https://github.com/davidgeorgeconstantin-spec/gold-trading-dashboard) |
+| Trading Analysis App | Streamlit dashboard with live metrics | Streamlit | [Repo](https://github.com/davidgeorgeconstantin-spec/trading-analysis-app) |
+| Data Automation Suite | Automated reporting and alert generation | Python | [Repo](https://github.com/davidgeorgeconstantin-spec/data-automation-suite) |
+
+### Core Skills
+
+**Analysis** — Exploratory analysis, KPI design, business recommendations, data cleaning  
+**Programming** — Python (pandas, numpy, plotly, Streamlit), SQL (joins, window functions, aggregations)  
+**Automation** — Scripting, scheduled reports, data pipelines  
+**Tools** — Git, GitHub, Jupyter-style workflows, visualization
+
+### Education
+Ingineria Sistemelor Multimedia — Universitatea Valahia
 
 ### Contact
 - Email: davidgeorgeconstantin@gmail.com
-- GitHub: [davidgeorgeconstantin-spec](https://github.com/davidgeorgeconstantin-spec)
-- LinkedIn: (add your link)
+- LinkedIn: *add your profile link*
 
 ---
-*Pin the top 4–6 projects on your GitHub profile and share this page with recruiters.*
+
+<div align="center">
+Open to junior opportunities in Data Analysis, Business Intelligence and Automation.<br>
+Pin the strongest projects on your profile and share this page with recruiters.
+</div>
