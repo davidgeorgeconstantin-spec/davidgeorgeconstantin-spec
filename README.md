@@ -17,12 +17,16 @@ I build reliable automation, data pipelines, and analytical tools that solve rea
 
 ---
 
-## Why recruiters should look at this profile
+## Live Demos
 
-- **End-to-end projects** — not tutorials. Each repository solves a clear business problem.
-- **Production-minded code** — modular structure, logging, validation, clear READMEs.
-- **Relevant stack** — Python, FastAPI, ETL pipelines, SQL, data analysis, automation.
-- **Ready to contribute** — clean Git history, documented projects, easy to review.
+| Project | Demo | Status |
+|---------|------|--------|
+| **Trading Analysis App** | [Open Streamlit App](https://trading-analysis-app.streamlit.app) | Deploy pe Streamlit Cloud |
+| **Gold Trading Dashboard** | [Open HTML Dashboard](https://davidgeorgeconstantin-spec.github.io/gold-trading-dashboard/) | GitHub Pages |
+| **FastAPI Analytics API** | [API Docs](https://fastapi-analytics-api.onrender.com/docs) | Deploy pe Render |
+| **E-Commerce Analysis** | [View Charts](https://davidgeorgeconstantin-spec.github.io/ecommerce-sales-analysis/) | GitHub Pages |
+
+> **Notă:** Unele linkuri necesită deploy. Vezi instrucțiunile de mai jos pentru activare rapidă (gratuit).
 
 ---
 
@@ -71,7 +75,6 @@ Python · FastAPI · SQL · Git · Streamlit · scikit-learn
 
 <div align="center">
 
-**Tip for maximum impact:** Pin the 6 projects above on your profile.<br>
-Recruiters spend ~10 seconds on a GitHub profile — make those seconds count.
+**Tip:** Activează demo-urile (instrucțiuni în fiecare repo) și pin-uiește cele 6 proiecte de mai sus.
 
 </div>
