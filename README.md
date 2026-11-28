@@ -17,6 +17,16 @@ I build reliable automation, data pipelines, and analytical tools that solve rea
 
 ---
 
+## Senior-Level Projects
+
+| Project | What it shows | Stack |
+|---------|---------------|-------|
+| [**Event-Driven Order System**](https://github.com/davidgeorgeconstantin-spec/event-driven-order-system) | DDD, CQRS, domain events, explicit state machines | Python |
+| [**Distributed Task Orchestrator**](https://github.com/davidgeorgeconstantin-spec/distributed-task-orchestrator) | Retry policies, dead-letter queues, exponential backoff | Python |
+| [**Real-Time Analytics Pipeline**](https://github.com/davidgeorgeconstantin-spec/real-time-analytics-pipeline) | Sliding windows, anomaly detection, stream processing | Python |
+
+---
+
 ## Live Demos
 
 | Project | Demo | Status |
@@ -24,13 +34,10 @@ I build reliable automation, data pipelines, and analytical tools that solve rea
 | **Trading Analysis App** | [Open Streamlit App](https://trading-analysis-app.streamlit.app) | Deploy pe Streamlit Cloud |
 | **Gold Trading Dashboard** | [Open HTML Dashboard](https://davidgeorgeconstantin-spec.github.io/gold-trading-dashboard/) | GitHub Pages |
 | **FastAPI Analytics API** | [API Docs](https://fastapi-analytics-api.onrender.com/docs) | Deploy pe Render |
-| **E-Commerce Analysis** | [View Charts](https://davidgeorgeconstantin-spec.github.io/ecommerce-sales-analysis/) | GitHub Pages |
-
-> **Notă:** Unele linkuri necesită deploy. Vezi instrucțiunile de mai jos pentru activare rapidă (gratuit).
 
 ---
 
-## Strongest Projects (Pin these)
+## Core Projects
 
 | Project | What it shows | Stack |
 |---------|---------------|-------|
@@ -44,6 +51,9 @@ I build reliable automation, data pipelines, and analytical tools that solve rea
 ---
 
 ## Core Skills
+
+**Architecture & Systems**  
+Event-driven design · CQRS · Domain events · Retry & dead-letter patterns · Stream processing · Anomaly detection
 
 **Automation & Engineering**  
 ETL pipelines · Scripting · Process automation · API development · Data validation · Logging
@@ -75,6 +85,6 @@ Python · FastAPI · SQL · Git · Streamlit · scikit-learn
 
 <div align="center">
 
-**Tip:** Activează demo-urile (instrucțiuni în fiecare repo) și pin-uiește cele 6 proiecte de mai sus.
+Pin the senior-level projects and the strongest core projects on your profile.
 
 </div>
