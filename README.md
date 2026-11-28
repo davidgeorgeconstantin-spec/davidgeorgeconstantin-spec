@@ -23,6 +23,9 @@ Focused on roles that combine analytical thinking with technical implementation 
 
 | Project | Description | Stack | Link |
 |---------|-------------|-------|------|
+| Sales Forecasting ML | End-to-end forecasting pipeline with feature engineering & model evaluation | scikit-learn, pandas | [Repo](https://github.com/davidgeorgeconstantin-spec/sales-forecasting-ml) |
+| ETL Data Pipeline | Modular Extract-Transform-Load with validation and audit logging | pandas | [Repo](https://github.com/davidgeorgeconstantin-spec/etl-data-pipeline) |
+| FastAPI Analytics API | Production-style REST API for metrics and filtered queries | FastAPI | [Repo](https://github.com/davidgeorgeconstantin-spec/fastapi-analytics-api) |
 | E-Commerce Sales Analysis | Full revenue, AOV and segment analysis with insights | pandas, Plotly | [Repo](https://github.com/davidgeorgeconstantin-spec/ecommerce-sales-analysis) |
 | Customer Churn Analysis | Risk segmentation and retention recommendations | pandas, seaborn | [Repo](https://github.com/davidgeorgeconstantin-spec/customer-churn-analysis) |
 | SQL Business Analytics | Production-style queries for commercial questions | SQL | [Repo](https://github.com/davidgeorgeconstantin-spec/sql-business-analytics) |
@@ -33,9 +36,9 @@ Focused on roles that combine analytical thinking with technical implementation 
 ### Core Skills
 
 **Analysis** — Exploratory analysis, KPI design, business recommendations, data cleaning  
-**Programming** — Python (pandas, numpy, plotly, Streamlit), SQL (joins, window functions, aggregations)  
-**Automation** — Scripting, scheduled reports, data pipelines  
-**Tools** — Git, GitHub, Jupyter-style workflows, visualization
+**Programming** — Python (pandas, numpy, scikit-learn, FastAPI, Streamlit, plotly), SQL  
+**Automation & Engineering** — ETL pipelines, APIs, scripting, model evaluation  
+**Tools** — Git, GitHub, data validation, logging
 
 ### Education
 Ingineria Sistemelor Multimedia — Universitatea Valahia
@@ -47,6 +50,6 @@ Ingineria Sistemelor Multimedia — Universitatea Valahia
 ---
 
 <div align="center">
-Open to junior opportunities in Data Analysis, Business Intelligence and Automation.<br>
-Pin the strongest projects on your profile and share this page with recruiters.
+Open to junior opportunities in Data Analysis, Business Intelligence, Automation and Junior Data Engineering.<br>
+Pin 5–6 of the strongest projects on your profile.
 </div>
