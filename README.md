@@ -2,64 +2,60 @@
 
 # David George Constantin
 
-### Python Developer · Automation Engineer · Backend Systems
+### Full-Stack Engineer · Backend & Systems · Automation & Data Pipelines
 
-I design and build production-grade systems: event-driven architectures, workflow engines, observability platforms, and data quality frameworks.
+I build production-oriented systems: event-driven architectures, workflow engines, APIs, observability, and full-stack applications with clean TypeScript/React and Python backends.
 
-[![Python](https://img.shields.io/badge/Python-Expert-3776AB?logo=python&logoColor=white)]()
-[![Architecture](https://img.shields.io/badge/Architecture-Event%20Driven%20%7C%20CQRS-8B5CF6)]()
-[![Systems](https://img.shields.io/badge/Systems-Observability%20%7C%20Workflows-F59E0B)]()
+[![TypeScript](https://img.shields.io/badge/TypeScript-Strong-3178C6?logo=typescript&logoColor=white)]()
+[![Python](https://img.shields.io/badge/Python-Strong-3776AB?logo=python&logoColor=white)]()
+[![React/Next.js](https://img.shields.io/badge/React%2FNext.js-Strong-61DAFB?logo=react&logoColor=black)]()
+[![Systems](https://img.shields.io/badge/Systems-Event%20Driven%20%7C%20CQRS%20%7C%20Observability-8B5CF6)]()
 
-**Open to remote opportunities** · Targeting mid-level / senior-leaning roles
+**Open to remote opportunities** · Targeting mid-level to senior-leaning Full-Stack / Backend / Platform roles (20.000+ RON / ~4.000+ EUR net)
+
+**Portfolio:** [davidgeorgeconstantin-spec.github.io](https://davidgeorgeconstantin-spec.github.io/)  
+**Email:** davidgeorgeconstantin@gmail.com
 
 </div>
 
 ---
 
-## Advanced Systems Projects
+## Selected Advanced Projects
 
-| Project | What it shows | Stack |
-|---------|---------------|-------|
-| [**Observability Platform**](https://github.com/davidgeorgeconstantin-spec/observability-platform) | Metrics, alerting rules, production instrumentation | Python |
-| [**API Gateway + Auth**](https://github.com/davidgeorgeconstantin-spec/api-gateway-auth) | JWT, rate limiting, middleware pipeline | Python |
-| [**Data Quality Framework**](https://github.com/davidgeorgeconstantin-spec/data-quality-framework) | Rule engine, quality scoring, governance | Python |
-| [**Workflow Engine**](https://github.com/davidgeorgeconstantin-spec/workflow-engine) | Saga pattern, compensation, conditional steps | Python |
-| [**Event-Driven Order System**](https://github.com/davidgeorgeconstantin-spec/event-driven-order-system) | DDD, CQRS, domain events | Python |
-| [**Distributed Task Orchestrator**](https://github.com/davidgeorgeconstantin-spec/distributed-task-orchestrator) | Retry, dead-letter, exponential backoff | Python |
-| [**Real-Time Analytics Pipeline**](https://github.com/davidgeorgeconstantin-spec/real-time-analytics-pipeline) | Sliding windows, anomaly detection | Python |
-
----
-
-## Core Engineering Projects
-
-| Project | What it shows | Stack |
-|---------|---------------|-------|
-| [**ETL Data Pipeline**](https://github.com/davidgeorgeconstantin-spec/etl-data-pipeline) | Modular ETL + validation | Python |
-| [**FastAPI Analytics API**](https://github.com/davidgeorgeconstantin-spec/fastapi-analytics-api) | REST API design | FastAPI |
-| [**Sales Forecasting ML**](https://github.com/davidgeorgeconstantin-spec/sales-forecasting-ml) | Full ML pipeline | scikit-learn |
-| [**Data Automation Suite**](https://github.com/davidgeorgeconstantin-spec/data-automation-suite) | Automated reporting | Python |
+| Project | What it demonstrates | Stack | Link |
+|---------|----------------------|-------|------|
+| [**Workflow Engine**](https://github.com/davidgeorgeconstantin-spec/workflow-engine) | Saga pattern, compensation, conditional & parallel steps | Python | [Code](https://github.com/davidgeorgeconstantin-spec/workflow-engine) |
+| [**API Gateway + Auth**](https://github.com/davidgeorgeconstantin-spec/api-gateway-auth) | JWT, rate limiting, middleware pipeline, request validation | Python | [Code](https://github.com/davidgeorgeconstantin-spec/api-gateway-auth) |
+| [**Real-Time Analytics Pipeline**](https://github.com/davidgeorgeconstantin-spec/real-time-analytics-pipeline) | Stream processing, windowing, anomaly detection | Python | [Code](https://github.com/davidgeorgeconstantin-spec/real-time-analytics-pipeline) |
+| [**FastAPI Analytics API**](https://github.com/davidgeorgeconstantin-spec/fastapi-analytics-api) | Production-style REST API with caching & structured responses | FastAPI / Python | [Code](https://github.com/davidgeorgeconstantin-spec/fastapi-analytics-api) |
+| [**BookIt API**](https://github.com/davidgeorgeconstantin-spec/bookit-api) | Full REST booking API + React frontend, Zod, PostgreSQL, tests | Node.js / Express / React | [Demo](https://davidgeorgeconstantin-spec.github.io/bookit-api/) |
+| [**Next.js Portfolio & Blog**](https://github.com/davidgeorgeconstantin-spec/nextjs-portfolio) | App Router, Markdown blog, animations, static export | Next.js / TypeScript / Tailwind | [Demo](https://davidgeorgeconstantin-spec.github.io/nextjs-portfolio/) |
+| [**Spendly**](https://github.com/davidgeorgeconstantin-spec/spendly) | Expense tracker with filters, charts, local persistence | React / TypeScript / Vite | [Demo](https://davidgeorgeconstantin-spec.github.io/spendly/) |
 
 ---
 
-## Skills that support $4k+/month roles
+## Core Skills
 
-**Systems Design**  
-Event-driven architecture · CQRS · Saga pattern · Workflow orchestration · Observability
+**Full-Stack**  
+TypeScript · React · Next.js · Node.js / Express · REST APIs · Tailwind · Vite
 
-**Reliability**  
-Retry policies · Dead-letter queues · Rate limiting · Data quality rules · Alerting
+**Backend & Systems**  
+Python · FastAPI · Event-driven architecture · CQRS · Saga / Workflow orchestration · JWT / Rate limiting · Observability
 
-**Engineering**  
-Python · FastAPI · SQL · ETL · API security · Structured logging
+**Data & Automation**  
+ETL pipelines · Sales forecasting (scikit-learn) · Real-time analytics · SQL · Data quality rules
+
+**Other**  
+PostgreSQL · GitHub Actions · Structured logging · Testing (Vitest / Supertest)
 
 ---
 
 ## Currently looking for
 
-- Mid-level **Python Developer** / **Backend Engineer**
-- **Automation / Platform Engineer**
-- **Data Engineer** (pipeline + quality focus)
-- Remote positions ($4,000+/month range)
+- Remote **Full-Stack Engineer** (TypeScript/React + Python or Node)
+- **Backend / Platform Engineer** with systems design focus
+- **Automation / Data Pipeline** roles
+- Mid to senior-leaning positions with competitive remote compensation (20.000+ RON net or equivalent)
 
 ---
 
@@ -67,12 +63,12 @@ Python · FastAPI · SQL · ETL · API security · Structured logging
 
 - **Email:** davidgeorgeconstantin@gmail.com
 - **GitHub:** [davidgeorgeconstantin-spec](https://github.com/davidgeorgeconstantin-spec)
-- **LinkedIn:** *add your link*
+- **Portfolio:** [davidgeorgeconstantin-spec.github.io](https://davidgeorgeconstantin-spec.github.io/)
 
 ---
 
 <div align="center">
 
-Pin the 6–7 advanced systems projects for maximum impact with recruiters.
+Strong preference for remote product/engineering roles. Happy to discuss specific projects or do a technical screen.
 
 </div>
