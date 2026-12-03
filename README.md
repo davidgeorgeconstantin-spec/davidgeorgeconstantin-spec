@@ -24,6 +24,9 @@ I build production-oriented systems: event-driven architectures, workflow engine
 
 | Project | What it demonstrates | Stack | Link |
 |---------|----------------------|-------|------|
+| [**realtime-board**](https://github.com/davidgeorgeconstantin-spec/realtime-board) | Real-time collaborative Kanban — event-sourced WebSocket server (auth, rate limiting, snapshot resync) + React client · **35 tests, CI** | TypeScript · Node · React | [Code](https://github.com/davidgeorgeconstantin-spec/realtime-board) |
+| [**taskqueue**](https://github.com/davidgeorgeconstantin-spec/taskqueue) | Durable job queue — JSONL journal + snapshot compaction, exponential-backoff retries, dead-letter queue, dependency-free HTTP API · **29 tests, CI** | TypeScript · Node | [Code](https://github.com/davidgeorgeconstantin-spec/taskqueue) |
+| [**askdocs**](https://github.com/davidgeorgeconstantin-spec/askdocs) | RAG document Q&A API with citations — paragraph chunking, pluggable embeddings, SQLite vector store, grounded answers · **28 tests, CI** | TypeScript · Express · SQL | [Code](https://github.com/davidgeorgeconstantin-spec/askdocs) |
 | [**Workflow Engine**](https://github.com/davidgeorgeconstantin-spec/workflow-engine) | Saga pattern, compensation, conditional & parallel steps | Python | [Code](https://github.com/davidgeorgeconstantin-spec/workflow-engine) |
 | [**API Gateway + Auth**](https://github.com/davidgeorgeconstantin-spec/api-gateway-auth) | JWT, rate limiting, middleware pipeline, request validation | Python | [Code](https://github.com/davidgeorgeconstantin-spec/api-gateway-auth) |
 | [**Real-Time Analytics Pipeline**](https://github.com/davidgeorgeconstantin-spec/real-time-analytics-pipeline) | Stream processing, windowing, anomaly detection | Python | [Code](https://github.com/davidgeorgeconstantin-spec/real-time-analytics-pipeline) |
@@ -31,6 +34,8 @@ I build production-oriented systems: event-driven architectures, workflow engine
 | [**BookIt API**](https://github.com/davidgeorgeconstantin-spec/bookit-api) | Full REST booking API + React frontend, Zod, PostgreSQL, tests | Node.js / Express / React | [Demo](https://davidgeorgeconstantin-spec.github.io/bookit-api/) |
 | [**Next.js Portfolio & Blog**](https://github.com/davidgeorgeconstantin-spec/nextjs-portfolio) | App Router, Markdown blog, animations, static export | Next.js / TypeScript / Tailwind | [Demo](https://davidgeorgeconstantin-spec.github.io/nextjs-portfolio/) |
 | [**Spendly**](https://github.com/davidgeorgeconstantin-spec/spendly) | Expense tracker with filters, charts, local persistence | React / TypeScript / Vite | [Demo](https://davidgeorgeconstantin-spec.github.io/spendly/) |
+
+> 🔬 **92 automated tests** across the three newest systems repos — typecheck-clean, GitHub Actions CI green on every push.
 
 ---
 
